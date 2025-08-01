@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <title>Password Generator</title>
+</head>
+
+<body class="flex items-center justify-center min-h-screen bg-blue-200">
+  <div class="container bg-white flex flex-col justify-center items-center p-4 rounded-lg w-fit shadow-md">
+    <h1 class="mb-4 text-xl text-blue-600 font-medium">Password Generator</h1>
+
+    <div class="bg-gray-100 rounded-full p-2 px-4 mb-4 flex items-center gap-2 w-full">
+      <input
+        type="text"
+        readonly
+        id="input"
+        class="bg-gray-100 w-full focus:outline-none text-lg"
+      />
+      <i class="fa-regular fa-copy hover:cursor-pointer text-gray-600" id="icon"></i>
+    </div>
+
+    <div class="flex items-center justify-between gap-4 w-full mb-2">
+      <label for="passwordlength" class="font-medium">Password Length</label>
+      <input type="range" max="24" min="6" value="12" id="passwordlength" class="hover:cursor-pointer"  />
+      <p class="bg-gray-100 p-1 rounded outline-none  font-medium" id="rangeValue">12</p>
+    </div>
+
+  <div class="space-y-3 w-full mt-4">
+  <div class="flex justify-between items-center">
+    <label for="includeUpperCase" class="text-gray-700 font-medium">Include Uppercase</label>
+    <input type="checkbox" checked id="includeUpperCase" class="w-5 h-5 accent-blue-500" />
+  </div>
+
+  <div class="flex justify-between items-center">
+    <label for="includeLowerCase" class="text-gray-700 font-medium">Include Lowercase</label>
+    <input type="checkbox" checked id="includeLowerCase" class="w-5 h-5 accent-blue-500" />
+  </div>
+
+  <div class="flex justify-between items-center">
+    <label for="includeNumbers" class="text-gray-700 font-medium">Include Numbers</label>
+    <input type="checkbox" checked id="includeNumbers" class="w-5 h-5 accent-blue-500" />
+  </div>
+
+  <div class="flex justify-between items-center">
+    <label for="includeSymbols" class="text-gray-700 font-medium">Include Symbols</label>
+    <input type="checkbox" checked id="includeSymbols" class="w-5 h-5 accent-blue-500" />
+  </div>
+</div>
+
+    <button class="mt-4 bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 transition transition-all duration-300 ease-in-out  hover:translate-y-[-2px]
+" id="button">
+      Generate Password
+    </button>
+
+ <div class="w-full mt-6">
+  <div class="flex justify-between items-center mb-2">
+    <p class="text-gray-800 font-semibold">Password Strength</p>
+    <span id="strengthText" class="text-yellow-600 font-semibold">Strength</span>
+  </div>
+
+  <div class="w-full bg-gray-300 rounded-full h-3">
+    <div id="strengthBar" class="h-3 rounded-full" style="width: 50%"></div>
+  </div>
+</div>
+
+<script src="first.js"></script>
+</body>
+</html>
+
